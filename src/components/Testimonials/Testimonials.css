@@ -1,0 +1,11 @@
+#testimonios h2 { margin-bottom: 16px; }
+.testimonials__wrap { position: relative; }
+.testimonials__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.testimonials__item { padding: 18px; }
+.testimonials__item p { margin: 0 0 8px; }
+.testimonials__item cite { color: var(--c-text-muted); font-style: normal; font-size: 14px; }
+
+
+@media (max-width: 900px) {
+.testimonials__grid { grid-template-columns: 1fr; }
+}

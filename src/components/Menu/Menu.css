@@ -1,0 +1,15 @@
+#menu h2 { margin-bottom: 10px; }
+.menu__lead { color: var(--c-text-muted); margin: 0 0 24px; }
+.menu__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.menu__card { overflow: hidden; }
+.menu__card img { width: 100%; height: 220px; object-fit: cover; }
+.menu__body { padding: 14px; display: grid; gap: 6px; }
+.menu__title { font-weight: 600; }
+.menu__desc { color: var(--c-text-muted); font-size: 14px; }
+.menu__price { margin-top: 6px; font-weight: 700; color: var(--c-accent); }
+
+
+@media (max-width: 900px) {
+.menu__grid { grid-template-columns: 1fr; }
+.menu__card img { height: 200px; }
+}

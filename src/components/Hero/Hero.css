@@ -1,0 +1,13 @@
+.hero { padding: 48px 0 12px; background: radial-gradient(1200px 500px at 20% 0%, rgba(183,134,82,.25), transparent), var(--c-bg); }
+.hero__grid { display: grid; grid-template-columns: 1.1fr .9fr; align-items: center; gap: 28px; }
+.hero__copy { padding: 28px; }
+.hero__copy p { color: var(--c-text-muted); margin: 0 0 16px; }
+.hero__actions { display: flex; gap: 12px; align-items: center; }
+.hero__ghost { color: var(--c-accent); text-decoration: none; font-weight: 600; opacity: .9; }
+.hero__ghost:hover { opacity: 1; }
+.hero__image img { border-radius: var(--radius); box-shadow: var(--shadow-soft); }
+
+
+@media (max-width: 900px) {
+.hero__grid { grid-template-columns: 1fr; }
+}
