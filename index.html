@@ -1,46 +1,59 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="es">
-<head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>CAFÉ DE AUTOR | El arte del café bien hecho</title>
-<meta name="description" content="Café de autor en tu barrio. Espresso, lattes y pastelería artesanal. Pedidos para llevar y suscripción de granos tostados."/>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" type="image/svg+xml" href="/logo.svg" />
+    <meta name="theme-color" content="#00adb5" />
+    <title>CAFÉ DE AUTOR | El arte del café bien hecho</title>
+    <meta
+      name="description"
+      content="Café de autor en tu barrio. Espresso, lattes y pastelería artesanal. Pedidos para llevar y suscripción de granos tostados."
+    />
 
+    <!-- Open Graph / Social -->
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:title"
+      content="CAFÉ DE AUTOR | El arte del café bien hecho"
+    />
+    <meta
+      property="og:description"
+      content="Café de autor en tu barrio. Espresso, lattes y pastelería artesanal."
+    />
+    <meta property="og:image" content="/og.jpg" />
+    <meta property="og:locale" content="es_AR" />
 
-<!-- Open Graph / Social -->
-<meta property="og:type" content="website"/>
-<meta property="og:title" content="CAFÉ DE AUTOR | El arte del café bien hecho"/>
-<meta property="og:description" content="Café de autor en tu barrio. Espresso, lattes y pastelería artesanal."/>
-<meta property="og:image" content="/og.jpg"/>
-<meta property="og:locale" content="es_AR"/>
+    <!-- Fuentes elegantes: Playfair (titulares) + Inter (texto) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
 
-
-<!-- Fuentes elegantes: Playfair (titulares) + Inter (texto) -->
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
-
-
-<!-- GA4 loader (se activa si hay ID en env) -->
-<script>
-(function() {
-const GA_ID = null; // El runtime usa import.meta.env en main.jsx
-if (GA_ID) {
-const s1 = document.createElement('script');
-s1.async = true;
-s1.src = `https://www.googletagmanager.com/gtag/js?id=${GA_ID}`;
-document.head.appendChild(s1);
-window.dataLayer = window.dataLayer || [];
-function gtag(){dataLayer.push(arguments);}
-window.gtag = gtag;
-gtag('js', new Date());
-gtag('config', GA_ID);
-}
-})();
-</script>
-</head>
-<body>
-<div id="root"></div>
-<script type="module" src="/src/main.jsx"></script>
-</body>
+    <!-- GA4 loader (se activa si hay ID en env) -->
+    <script>
+      (function () {
+        const GA_ID = null; // El runtime usa import.meta.env en main.jsx
+        if (GA_ID) {
+          const s1 = document.createElement("script");
+          s1.async = true;
+          s1.src = `https://www.googletagmanager.com/gtag/js?id=${GA_ID}`;
+          document.head.appendChild(s1);
+          window.dataLayer = window.dataLayer || [];
+          function gtag() {
+            dataLayer.push(arguments);
+          }
+          window.gtag = gtag;
+          gtag("js", new Date());
+          gtag("config", GA_ID);
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
 </html>
